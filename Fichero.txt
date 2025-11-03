@@ -1,1 +1,9 @@
+<<<<<<< HEAD
 asas
+=======
+asas
+
+segundo mod
+
+tercera mod
+>>>>>>> e9a525e (Tercera mod)
